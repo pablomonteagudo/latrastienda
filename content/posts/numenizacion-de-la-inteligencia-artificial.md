@@ -6,7 +6,7 @@ categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
 ---
 
-## La anatomía de lo sagrado
+# La anatomía de lo sagrado
 
 Para abordar el impacto de una tecnología suele recurrirse a la sociología, a la economía o a la ingeniería. Este capítulo toma un camino distinto, porque me parece más revelador analizar la fascinación, el temor o incluso la confianza que empiezan a suscitar las inteligencias artificiales contemporáneas a través de un fenómeno más antiguo: la forma en que los seres humanos establecen relaciones con aquello que consideran superior, extraordinario o dotado de poderes que exceden lo ordinario. El fenómeno religioso.
 
