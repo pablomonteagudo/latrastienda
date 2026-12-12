@@ -30,7 +30,7 @@
   {{- end }}
 
   {{- if .Site.Params.tagline }}
-  <div class="masthead-tagline">{{ .Site.Params.tagline }}</div>
+  <div class="masthead-tagline">{{ replace (.Site.Params.tagline | htmlEscape) ". " ".<br>" | safeHTML }}</div>
   {{- end }}
 
   <nav class="masthead-nav">
