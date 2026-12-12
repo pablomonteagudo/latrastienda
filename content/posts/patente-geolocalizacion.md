@@ -18,4 +18,4 @@ Este tipo de tecnología tiene múltiples usos como:
 
 [Ver](https://patents.google.com/patent/US12149935B1)
 
-[DEsCARGAR](https://patentimages.storage.googleapis.com/b1/dc/3f/8c5668f165b153/US12149935.pdf)
+[Descargar](https://patentimages.storage.googleapis.com/b1/dc/3f/8c5668f165b153/US12149935.pdf)
