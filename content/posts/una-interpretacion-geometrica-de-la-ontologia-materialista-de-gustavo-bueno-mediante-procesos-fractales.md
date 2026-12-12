@@ -7,7 +7,7 @@ section: "Filosofía y letras"
 ---
 
 
-## Introducción
+### Introducción
 
 La ontología materialista desarrollada por Gustavo Bueno continúa siendo objeto de interpretaciones diversas y, en ocasiones, de importantes confusiones. Buena parte de los debates se centran en la comprensión de la relación entre la Materia ontológico-general, la Materia ontológico-especial y el papel desempeñado por el Ego trascendental.
 
