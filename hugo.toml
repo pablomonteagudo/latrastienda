@@ -25,9 +25,6 @@ summaryLength = 40
   tagTitleFormat = 'Entradas etiquetadas %s'
 
   [[params.footerLinks]]
-    name = 'Podcast'
-    url = '/podcast/'
-  [[params.footerLinks]]
     name = 'Acerca de'
     url = '/acerca-de/'
 

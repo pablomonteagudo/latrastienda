@@ -10,16 +10,6 @@
         document.getElementById('masthead-date').textContent = d.toLocaleDateString('es-ES', options);
       })();
     </script>
-    <div class="masthead-bookmark" id="masthead-bookmark"></div>
-    <script>
-      (function() {
-        var isMac = navigator.platform.toUpperCase().includes('MAC');
-        var el = document.getElementById('masthead-bookmark');
-        if (el) {
-          el.textContent = isMac ? 'Pulsa ⌘+D para guardar en favoritos' : 'Pulsa Ctrl+D para guardar en favoritos';
-        }
-      })();
-    </script>
     {{- if .Site.Params.enableSearch }}
     <div class="masthead-controls">
       <button id="search-toggle" aria-label="Search" title="Search">
