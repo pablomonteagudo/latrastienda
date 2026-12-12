@@ -1,0 +1,25 @@
+---
+title: "Visión artificial con dispositivos sencillos"
+date: "2025-06-22T20:07:59"
+slug: "computer-vision-with-home-devices"
+categories: ["tecnologia-y-ciencias"]
+section: "Tecnología y ciencias"
+summary: "En este blog muestro paso a paso cómo construir una solución de visión artificial que permite la detección de objetos y la emisión de alarmas si dicha detección se realiza en un perímetro geográfico determinado. El modelo de computer visión se despliega en el Edge en una Raspberrypi, mientras que el procesado de los mensajes se lleva a cabo en la nube de AWS."
+---
+<p>En este blog muestro paso a paso cómo construir una solución de visión artificial que permite la detección de objetos y la emisión de alarmas si dicha detección se realiza en un perímetro geográfico determinado. El modelo de computer visión se despliega en el Edge en una Raspberrypi <a href="https://www.raspberrypi.com/products/raspberry-pi-4-model-b/" title="">(https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)</a>, mientras que el procesado de los mensajes se lleva a cabo en la nube de AWS.</p>
+
+<p>Como GPS se utiliza el del teléfono móvil, que emite las coordenadas por Bluetooth a la Raspberrypi. El móvil también se utiliza como punto de acceso para connectividad con la nube. </p>
+
+<p>Se hace uso de servicios AWS IoT para la gestión del dispositivo y la emisión de mensajes -con MQTT- .  Para la detección en una geovalla, se utiliza Amazon Location Service. </p>
+
+<figure class="wp-block-image size-full is-resized"><img src="/wp-content/uploads/2026/04/158ba-picture_devices.jpeg" alt="" class="wp-image-2810" style="width:369px;height:auto" /></figure>
+
+<figure class="wp-block-image size-large is-resized"><img src="/wp-content/uploads/2026/04/b2125-architecture.jpg" alt="" class="wp-image-3284" style="width:617px;height:auto" /></figure>
+
+<p>La secuencia con los pasos enlazados es: </p>
+
+<p><a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/README.md" title="">Paso0</a> -- <a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/1.-Setup%20Raspberry%20Pi/1.step.md" title="">Paso1</a> -- <a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/2.-IoT-Greengrass-Core-software/2.1.-step.md" title="">Paso2 </a>-- <a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/2.-IoT-Greengrass-Core-software/2.2.-step.md" title="">Paso3</a> -- <a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/3.-Create-Greengrass-component/3.-step.md" title="">Paso4</a> --<a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/4.-Deploy-to-the-edge-and-see-it-in-action/4-step.md"> Paso5</a> -- <a href="https://github.com/rodzanto/ml-workshop/blob/master/machine-learning/computer-vision-end-to-end/5.-Setup-a-geofence/5.-step.md">Paso6</a> </p>
+
+<div class="wp-block-buttons">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://github.com/rodzanto/ml-workshop/tree/master/machine-learning/computer-vision-end-to-end">Ir</a></div>
+</div>

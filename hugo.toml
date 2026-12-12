@@ -1,0 +1,50 @@
+baseURL = 'https://pablomonteagudo.github.io/latrastienda/'
+locale = 'es-es'
+languageCode = 'es'
+defaultContentLanguage = 'es'
+title = 'La trastienda'
+theme = 'broadsheet'
+enableRobotsTXT = true
+canonifyURLs = true
+summaryLength = 40
+
+[permalinks]
+  posts = '/:year/:month/:day/:slug/'
+  categories = '/category/:slug/'
+  tags = '/tag/:slug/'
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[params]
+  description = 'La Trastienda es una web comprometida con la irrelevancia. Reflexiones ociosas y tecnología impersonal conviven aquí sin propósito.'
+  tagline = 'Reflexiones ociosas y tecnología impersonal'
+  showReadingTime = true
+  enableSearch = false
+  enableShareButtons = true
+  tagTitleFormat = 'Entradas etiquetadas %s'
+
+  [[params.footerLinks]]
+    name = 'Podcast'
+    url = '/podcast/'
+  [[params.footerLinks]]
+    name = 'Acerca de'
+    url = '/acerca-de/'
+
+[menu]
+  [[menu.main]]
+    name = 'Filosofía y letras'
+    pageRef = '/categories/filosofia-y-letras'
+    weight = 1
+  [[menu.main]]
+    name = 'Tecnología y ciencias'
+    pageRef = '/categories/tecnologia-y-ciencias'
+    weight = 2
+  [[menu.main]]
+    name = 'Antifilosofía y antitecnología (próximamente)'
+    pageRef = '/antifilosofia-y-antitecnologia'
+    weight = 3
+
+[markup.goldmark.renderer]
+  unsafe = true

@@ -1,0 +1,132 @@
+{{ define "main" }}
+<article class="article{{ if eq .Section "posts" }} article-post{{ end }}">
+  <header class="article-header">
+    {{- if .Params.section }}
+    <span class="article-section">{{ .Params.section }}</span>
+    {{- end }}
+
+    <h1 class="article-title">{{ .Title }}</h1>
+
+    {{- if .Params.summary }}
+    <p class="article-summary">{{ .Params.summary }}</p>
+    {{- end }}
+
+    <div class="article-meta">
+      {{- if .Params.author }}
+      <span class="article-author">Por {{ .Params.author }}</span>
+      {{- end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">
+        {{ time.Format "2 de January de 2006" .Date }}
+      </time>
+      {{- if .Params.readingTime | default .Site.Params.showReadingTime }}
+      <span class="article-reading-time">{{ .ReadingTime }} min de lectura</span>
+      {{- end }}
+    </div>
+  </header>
+
+  {{- if .Params.image }}
+  <figure class="article-image">
+    {{- if strings.HasSuffix .Params.image ".webp" }}
+    {{- $baseImage := replace .Params.image ".webp" "" }}
+    {{- $jpgPath := printf "static%s.jpg" $baseImage }}
+    {{- $pngPath := printf "static%s.png" $baseImage }}
+    <picture>
+      {{- $darkWebP := printf "static%s-dark.webp" $baseImage }}
+      {{- if fileExists $darkWebP }}
+      <source srcset="{{ $baseImage }}-dark.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+      {{- $darkJpg := printf "static%s-dark.jpg" $baseImage }}
+      {{- $darkPng := printf "static%s-dark.png" $baseImage }}
+      {{- if fileExists $darkJpg }}
+      <source srcset="{{ $baseImage }}-dark.jpg" type="image/jpeg" media="(prefers-color-scheme: dark)">
+      {{- else if fileExists $darkPng }}
+      <source srcset="{{ $baseImage }}-dark.png" type="image/png" media="(prefers-color-scheme: dark)">
+      {{- end }}
+      {{- end }}
+      <source srcset="{{ .Params.image }}" type="image/webp">
+      {{- if fileExists $jpgPath }}
+      <img src="{{ $baseImage }}.jpg" alt="{{ .Title }}">
+      {{- else if fileExists $pngPath }}
+      <img src="{{ $baseImage }}.png" alt="{{ .Title }}">
+      {{- else }}
+      <img src="{{ .Params.image }}" alt="{{ .Title }}">
+      {{- end }}
+    </picture>
+    {{- else }}
+    <img src="{{ .Params.image }}" alt="{{ .Title }}">
+    {{- end }}
+    {{- if .Params.imageCaption }}
+    <figcaption>{{ .Params.imageCaption }}</figcaption>
+    {{- end }}
+  </figure>
+  {{- end }}
+
+  <div class="article-content">
+    {{ .Content }}
+  </div>
+
+  <footer class="article-footer">
+    {{- if .Params.tags }}
+    <div class="article-tags">
+      {{- range .Params.tags }}
+      <a href="{{ "tags/" | relURL }}{{ . | urlize }}/" class="tag">{{ . }}</a>
+      {{- end }}
+    </div>
+    {{- end }}
+
+    {{- if .Site.Params.enableShareButtons }}
+    <div class="article-share" role="group" aria-label="Share">
+      <div class="article-share-buttons">
+        {{- /* Encode the title once for the buttons that embed it in a query string (X, Reddit, Email, SMS) so &, #, %, etc. can't break the link. LinkedIn/Facebook pass only the URL. */ -}}
+        {{- $shareTitle := partial "urlencode.html" .Title -}}
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ .Permalink }}" target="_blank" rel="noopener noreferrer" class="share-button share-linkedin" aria-label="Share on LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" target="_blank" rel="noopener noreferrer" class="share-button share-facebook" aria-label="Share on Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="{{ printf "https://twitter.com/intent/tweet?url=%s&text=%s" .Permalink $shareTitle | safeURL }}" target="_blank" rel="noopener noreferrer" class="share-button share-x" aria-label="Share on X">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </a>
+        <a href="{{ printf "https://www.reddit.com/submit?url=%s&title=%s" .Permalink $shareTitle | safeURL }}" target="_blank" rel="noopener noreferrer" class="share-button share-reddit" aria-label="Share on Reddit">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18V11c0-3 2-5 5-5"/><line x1="14" y1="18" x2="20" y2="6"/></svg>
+        </a>
+        {{- $emailSubject := $shareTitle -}}
+        {{- $emailBody := .Permalink -}}
+        {{- with .Params.summary }}{{ $emailBody = printf "%s%%0A%%0A%s" (partial "urlencode.html" .) $.Permalink }}{{ end -}}
+        <a href="{{ printf "mailto:?subject=%s&body=%s" $emailSubject $emailBody | safeURL }}" class="share-button share-email" aria-label="Share via Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+        </a>
+        {{- /* SMS/text share — mobile only (see .share-sms in CSS); sends the headline + URL via the device's default messaging app */ -}}
+        {{- $smsBody := printf "%s%%0A%s" $shareTitle .Permalink -}}
+        <a href="{{ printf "sms:?&body=%s" $smsBody | safeURL }}" class="share-button share-sms" aria-label="Share via text message">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </a>
+      </div>
+    </div>
+    {{- end }}
+  </footer>
+
+  {{- /* Post Navigation */ -}}
+  <nav class="article-nav">
+    <div class="article-nav-rule"></div>
+    <div class="article-nav-links">
+      {{- with .PrevInSection }}
+      <a href="{{ .Permalink }}" class="article-nav-prev">
+        <span class="article-nav-label">Anterior</span>
+        <span class="article-nav-title">{{ .Title }}</span>
+      </a>
+      {{- end }}
+      {{- with .NextInSection }}
+      <a href="{{ .Permalink }}" class="article-nav-next">
+        <span class="article-nav-label">Siguiente</span>
+        <span class="article-nav-title">{{ .Title }}</span>
+      </a>
+      {{- end }}
+    </div>
+    <a href="{{ .Site.BaseURL }}" class="article-nav-home">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </a>
+  </nav>
+</article>
+{{ end }}
