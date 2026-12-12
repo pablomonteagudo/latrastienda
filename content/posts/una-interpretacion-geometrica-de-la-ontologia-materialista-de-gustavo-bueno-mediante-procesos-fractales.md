@@ -6,7 +6,6 @@ categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
 ---
 
-# Una interpretación geométrica de la ontología materialista de Gustavo Bueno mediante procesos fractales
 
 ## Introducción
 
