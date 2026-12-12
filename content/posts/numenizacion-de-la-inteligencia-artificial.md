@@ -6,11 +6,11 @@ categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
 ---
 
-### La anatomía de lo sagrado
-
 Para abordar el impacto de una tecnología suele recurrirse a la sociología, a la economía o a la ingeniería. Este capítulo toma un camino distinto, porque me parece más revelador analizar la fascinación, el temor o incluso la confianza que empiezan a suscitar las inteligencias artificiales contemporáneas a través de un fenómeno más antiguo: la forma en que los seres humanos establecen relaciones con aquello que consideran superior, extraordinario o dotado de poderes que exceden lo ordinario. El fenómeno religioso.
 
 Hablar aquí de «lo sagrado» o de «la religión» no implica asumir una postura teológica ni validar ningún dogma. Lo sagrado puede estudiarse como un fenómeno antropológico e histórico, con la misma objetividad que cualquier otro. Un ciudadano ateo convencido modifica su comportamiento al entrar en un museo o en un cementerio: en el museo baja la voz, guarda distancia, adopta una actitud de respeto ante determinadas obras; en el cementerio mantiene un silencio y una disposición ritual que no depende de creer en una vida más allá. Depende de la consideración especial que se concede a los muertos y a su memoria.
+
+### La anatomía de lo sagrado
 
 Lo sagrado designa, en este sentido, un tipo determinado de relación y de conducta: respeto, reverencia, subordinación, temor, veneración o reconocimiento de un valor excepcional ante determinados espacios, objetos o entidades.
 
