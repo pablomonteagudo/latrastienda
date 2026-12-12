@@ -57,9 +57,6 @@
           {{- if $lead.Params.author }}
           <span class="article-author">Por {{ $lead.Params.author }}</span>
           {{- end }}
-          <time datetime="{{ $lead.Date.Format "2006-01-02" }}">
-            {{ time.Format "2 de January de 2006" $lead.Date }}
-          </time>
         </div>
       </div>
     </a>
@@ -113,9 +110,6 @@
           {{- end }}
           <h3 class="story-card-headline">{{ .Title }}</h3>
           <div class="article-meta">
-            <time datetime="{{ .Date.Format "2006-01-02" }}">
-              {{ time.Format "2 Jan 2006" .Date }}
-            </time>
           </div>
         </div>
       </a>
@@ -142,9 +136,6 @@
             <p class="story-item-summary">{{ .Params.summary }}</p>
             {{- end }}
           </div>
-          <time datetime="{{ .Date.Format "2006-01-02" }}">
-            {{ time.Format "2 Jan 2006" .Date }}
-          </time>
         </a>
       </article>
       {{- end }}

@@ -15,9 +15,6 @@
       {{- if .Params.author }}
       <span class="article-author">Por {{ .Params.author }}</span>
       {{- end }}
-      <time datetime="{{ .Date.Format "2006-01-02" }}">
-        {{ time.Format "2 de January de 2006" .Date }}
-      </time>
       {{- if .Params.readingTime | default .Site.Params.showReadingTime }}
       <span class="article-reading-time">{{ .ReadingTime }} min de lectura</span>
       {{- end }}

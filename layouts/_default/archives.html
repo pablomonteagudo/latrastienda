@@ -19,9 +19,6 @@
               {{- end }}
               <h3 class="story-item-headline">{{ .Title }}</h3>
             </div>
-            <time datetime="{{ .Date.Format "2006-01-02" }}">
-              {{ time.Format "2 Jan 2006" .Date }}
-            </time>
           </a>
         </article>
         {{- end }}
