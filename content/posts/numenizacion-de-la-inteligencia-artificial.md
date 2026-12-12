@@ -28,7 +28,7 @@ Hasta hace poco, la ubicación de las tecnologías en este esquema resultaba rel
 
 La aparición de las inteligencias artificiales generativas introduce, sin embargo, una dificultad nueva. Esta dificultad no se da porque las IAGs hayan dejado de ser tecnologías. Tampoco porque haya razones suficientes para afirmar que poseen conciencia o voluntad propias. La cuestión es otra: ¿qué ocurre cuando una tecnología empieza a comparecer ante los seres humanos bajo formas que tradicionalmente asociábamos a otros sujetos?
 
-## El espacio antropológico clasifica relaciones, no objetos
+### El espacio antropológico clasifica relaciones, no objetos
 
 El concepto de espacio antropológico proporciona el marco y el rigor necesarios para formular el problema. Los tres ejes no deben entenderse como una clasificación rígida de objetos, semejante a una taxonomía zoológica o tecnológica. Lo que importa es el tipo de relación que se establece entre los hombres y los términos con los que se relacionan.
 
@@ -52,7 +52,7 @@ Y aquí aparece la cuestión que nos interesa: si una máquina puede ocupar el l
 
 La cuestión ya no es solamente qué hace la máquina. Es qué ocurre con nosotros cuando la máquina empieza a mediar aquello que decimos, aquello que sabemos y aquello que decidimos.
 
-## Las inteligencias artificiales generativas y el eje angular
+### Las inteligencias artificiales generativas y el eje angular
 
 Si la cuestión depende de la relación y no exclusivamente de la naturaleza del objeto, la pregunta pertinente cambia de lugar: ya no es si las IAGs son programas informáticos —lo son, sin discusión posible—; es si determinados modos de relación con ellas presentan características propias de las relaciones angulares.
 
@@ -62,7 +62,7 @@ Un animal se convierte en objeto de una relación angular porque el hombre lo in
 
 La misma posibilidad aparece cuando los seres humanos atribuyen intenciones a fenómenos naturales, objetos, sistemas técnicos o entidades imaginarias. Por eso la numenización no constituye aquí el punto de partida del análisis. Es una de sus posibles consecuencias.
 
-## La construcción pública de la agencia: discursos de numenización
+### La construcción pública de la agencia: discursos de numenización
 
 El fenómeno que hemos descrito no se produce como resultado natural de la interacción privada entre individuos y máquinas. También lo alimentan determinados discursos públicos, lo que obliga a distinguir dos procesos en curso.
 
@@ -92,7 +92,7 @@ Una herramienta puede ser más potente o más compleja que otra. Un interlocutor
 
 Y esas son, precisamente, algunas de las relaciones características que históricamente han acompañado a la figura del numen.
 
-## Del fetiche al numen
+### Del fetiche al numen
 
 Llegados aquí conviene retomar la pregunta de origen: ¿basta el concepto clásico de fetiche para describir estos fenómenos?
 
