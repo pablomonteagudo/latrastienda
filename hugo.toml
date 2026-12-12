@@ -17,8 +17,8 @@ summaryLength = 40
   tag = 'tags'
 
 [params]
-  description = 'La Trastienda es una web comprometida con la irrelevancia. Reflexiones ociosas y tecnología impersonal conviven aquí sin propósito.'
-  tagline = 'Reflexiones ociosas y tecnología impersonal'
+  description = 'La Trastienda es una web.'
+  tagline = 'La Trastienda es una web comprometida con la irrelevancia. Reflexiones ociosas y tecnología impersonal conviven aquí sin propósito.'
   showReadingTime = true
   enableSearch = false
   enableShareButtons = true
@@ -41,7 +41,7 @@ summaryLength = 40
     pageRef = '/categories/tecnologia-y-ciencias'
     weight = 2
   [[menu.main]]
-    name = 'Antifilosofía y antitecnología (próximamente)'
+    name = 'Antifilosofía y antitecnología'
     pageRef = '/antifilosofia-y-antitecnologia'
     weight = 3
 
