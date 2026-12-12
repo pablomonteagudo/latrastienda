@@ -51,7 +51,7 @@
         {{- if $lead.Params.summary }}
         <p class="lead-story-summary">{{ $lead.Params.summary }}</p>
         {{- else if $lead.Summary }}
-        <p class="lead-story-summary">{{ $lead.Summary }}</p>
+        <p class="lead-story-summary">{{ $lead.Summary | plainify | htmlUnescape | truncate 240 }}</p>
         {{- end }}
         <div class="article-meta">
           {{- if $lead.Params.author }}

@@ -19,11 +19,11 @@
           {{- if .Params.summary }}
           <p class="story-item-summary">{{ .Params.summary }}</p>
           {{- else if .Summary }}
-          <p class="story-item-summary">{{ .Summary }}</p>
+          <p class="story-item-summary">{{ .Summary | plainify | htmlUnescape | truncate 240 }}</p>
           {{- end }}
           <div class="article-meta">
             {{- if .Params.author }}
-            <span class="article-author">By {{ .Params.author }}</span>
+            <span class="article-author">Por {{ .Params.author }}</span>
             {{- end }}
           </div>
         </div>
