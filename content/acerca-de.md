@@ -5,4 +5,10 @@ slug: "acerca-de"
 url: "/acerca-de/"
 ---
 
-Este es un ejemplo de página. A diferencia de las entradas, que se muestran en la página de inicio de tu blog en el orden en que se publicaron, las páginas se ajustan mejor a un contenido atemporal que usted quiere que sean más accesibles, como tus datos de contacto o la información acerca de ti. Haz clic en el enlace “Editar” para realizar cambios en esta página o añadir otra página.
+![Pablo Monteagudo Notario](/images/pablo-monteagudo.webp)
+
+La Trastienda es una web comprometida con la irrelevancia. Reflexiones ociosas y tecnología impersonal conviven aquí sin propósito.
+
+**Autor:** Pablo Monteagudo Notario
+
+**Contacto:** [pabmonno2@yahoo.es](mailto:pabmonno2@yahoo.es)
