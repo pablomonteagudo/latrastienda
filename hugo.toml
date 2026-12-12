@@ -11,7 +11,6 @@ summaryLength = 40
 [permalinks]
   posts = '/:year/:month/:day/:slug/'
   categories = '/category/:slug/'
-  tags = '/tag/:slug/'
 
 [taxonomies]
   category = 'categories'
