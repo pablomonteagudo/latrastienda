@@ -8,7 +8,6 @@ image: "/wp-content/uploads/2026/04/b5c60-cropped-torosconvento-e1769887484683.p
 summary: "Selección de cinco autores que han reflexionado sobre la tensión entre memoria y pérdida, entre herencia y desarraigo, ofreciendo perspectivas que iluminan el modo en que los vivos se relacionan con su pasado."
 ---
 
-![](/wp-content/uploads/2026/04/b5c60-cropped-torosconvento-e1769887484683.png)
 
 La relación entre los antepasados y el olvido es un asunto antropológico de primer orden. Recordar a quienes nos precedieron es necesario para comprendernos en el tiempo y en el mundo. Más aún, nuestro forma de estar en el mundo hoy está influenciada por nuestros antepasados. Sin embargo, el olvido va moldeando lo que de ellos permanece en nosotros.
 
