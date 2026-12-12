@@ -6,10 +6,9 @@ categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
 summary: "El tema esbozado en esta conferencia se desarrolla con más detalles en este artículo: https://www.fgbueno.es/bas/pdf3/bas59g.pdf"
 ---
-<p>Salamanca, Octubre 2023.</p>
 
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+Salamanca, Octubre 2023.
+
 https://youtu.be/Qu5LeN1NiBA?si=DJKhGTUilGVtJqqH
-</div></figure>
 
-<p>El tema esbozado en esta conferencia se desarrolla con más detalles en este artículo: <a href="https://www.fgbueno.es/bas/pdf3/bas59g.pdf">https://www.fgbueno.es/bas/pdf3/bas59g.pdf</a></p>
+El tema esbozado en esta conferencia se desarrolla con más detalles en este artículo: <https://www.fgbueno.es/bas/pdf3/bas59g.pdf>

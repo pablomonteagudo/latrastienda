@@ -2,7 +2,11 @@
 
 Web estática hecha con [Hugo](https://gohugo.io/) y el tema [Broadsheet](https://github.com/parkscloud/hugo-broadsheet), migrada desde entrastienda.wordpress.com.
 
-## Cómo añadir una entrada
+## Editar con el editor visual
+
+Entra en https://app.pagescms.org con tu cuenta de GitHub y abre el repositorio `latrastienda`. Verás "Entradas" y "Páginas" con un editor como el de WordPress. Al guardar, la web se publica sola en unos minutos.
+
+## Cómo añadir una entrada a mano
 
 Crea un archivo en `content/posts/`, por ejemplo `content/posts/mi-entrada.md`:
 
