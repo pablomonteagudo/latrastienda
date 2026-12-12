@@ -5,7 +5,7 @@ slug: "acerca-de"
 url: "/acerca-de/"
 ---
 
-![Pablo Monteagudo Notario](/images/pablo-monteagudo.webp)
+<img src="/images/pablo-monteagudo.webp" alt="Pablo Monteagudo Notario" style="width:180px;height:auto;border-radius:4px;display:block;margin:0 0 1.5rem 0;">
 
 La Trastienda es una web comprometida con la irrelevancia. Reflexiones ociosas y tecnología impersonal conviven aquí sin propósito.
 
