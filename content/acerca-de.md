@@ -1,5 +1,5 @@
 ---
-title: "Acerca de"
+title: "Acerca del autor"
 date: "2026-04-03T15:45:25"
 slug: "acerca-de"
 url: "/acerca-de/"

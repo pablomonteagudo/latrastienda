@@ -25,7 +25,7 @@ summaryLength = 40
   tagTitleFormat = 'Entradas etiquetadas %s'
 
   [[params.footerLinks]]
-    name = 'Acerca de'
+    name = 'Acerca del autor'
     url = '/acerca-de/'
 
 [menu]
