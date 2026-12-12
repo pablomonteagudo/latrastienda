@@ -3,7 +3,7 @@ title: "Certificado digital de geolocalización (PATENTE USPTO 12149935B1)"
 date: "2026-04-08T19:12:41"
 slug: "patente-geolocalizacion"
 categories: ["innovacion", "tecnologia-y-ciencias"]
-section: "Tecnología y ciencias"
+section: "Innovación"
 featured: true
 summary: "Se trata de una invención patentada para certificar las ubicaciones geográficas de dispositivos conectados a una red de telecomunicaciones mediante certificados firmados digitalmente."
 ---
