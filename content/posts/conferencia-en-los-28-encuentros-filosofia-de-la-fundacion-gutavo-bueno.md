@@ -9,6 +9,6 @@ summary: "El tema esbozado en esta conferencia se desarrolla con más detalles e
 
 Salamanca, Octubre 2023.
 
-https://youtu.be/Qu5LeN1NiBA?si=DJKhGTUilGVtJqqH
+{{< youtube Qu5LeN1NiBA >}}
 
 El tema esbozado en esta conferencia se desarrolla con más detalles en este artículo: <https://www.fgbueno.es/bas/pdf3/bas59g.pdf>
