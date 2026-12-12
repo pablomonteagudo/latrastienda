@@ -1,5 +1,5 @@
 <header class="masthead">
-  <div class="masthead-top">
+  <div class="masthead-top" style="flex-wrap:wrap;gap:0.25rem 1rem;">
     <div class="masthead-date" id="masthead-date">
       {{ now | time.Format "Monday, 2 de January de 2006" }}
     </div>
@@ -10,6 +10,7 @@
         document.getElementById('masthead-date').textContent = d.toLocaleDateString('es-ES', options);
       })();
     </script>
+    <a class="masthead-author" href="{{ "acerca-de/" | absURL }}" style="color:inherit;text-decoration:none;">Pablo Monteagudo Notario</a>
     {{- if .Site.Params.enableSearch }}
     <div class="masthead-controls">
       <button id="search-toggle" aria-label="Search" title="Search">
