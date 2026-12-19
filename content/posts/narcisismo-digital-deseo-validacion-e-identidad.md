@@ -1,5 +1,5 @@
 ---
-title: "Narcisismo digital: deseo, validación e identidad"
+title: "Narcisismo digital"
 date: "2000-11-02T19:00:31"
 slug: "narcisismo-digital-deseo-validacion-e-identidad"
 categories: ["filosofia-y-letras"]
