@@ -1,6 +1,6 @@
 ---
 title: "La soberanía como capacidad institucional"
-date: "2025-12-11T19:16:41"
+date: "2027-01-01T19:16:41"
 slug: "la-soberania-como-capacidad-institucional"
 categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
