@@ -42,7 +42,7 @@ Como señalábamos antes, no es que desaparezca la regulación pública; cambia,
 
 El derecho sigue fijando condiciones, procedimientos y límites, pero otorga un peso creciente a una pregunta que antes resultaba casi secundaria: ¿qué quiere el (nuevo) titular?
 
-Este desplazamiento se deja ver, con distintos matices e intensidades, en debates contemporáneos como la eutanasia, la gestación subrogada, el alcance del consentimiento en ciertas intervenciones sobre la integridad corporal (“cambio de sexo”) o, con rasgos propios, la regulación del aborto.
+Este desplazamiento se deja ver, con distintos matices, en debates contemporáneos como la eutanasia, la gestación subrogada, el alcance del consentimiento en ciertas intervenciones sobre la integridad corporal (“cambio de sexo”) o, con rasgos propios, la regulación del aborto.
 
 No hace falta zanjar aquí ninguno de esos debates para advertir el elemento que los recorre a todos. En cada uno aparece, bajo formas distintas, la misma cuestión sobre dónde pasa la frontera entre lo comunitariamente protegido y lo individualmente disponible.
 
@@ -54,9 +54,9 @@ Cabe tener derecho a algo sin poder disponer de ello de cualquier manera. Por ej
 
 La diferencia se revela justo allí donde asoman límites a la renuncia, a la transmisión o al consentimiento. La transformación contemporánea podría describirse, en parte, como un corrimiento de esa frontera. Ciertas facultades antes acotadas por una concepción objetiva del bien pasan a leerse desde la capacidad de autodeterminación de quien figura como titular. Por ejemplo, el derecho a la integridad física, tradicionalmente indisponible, es hoy disponible en las intervenciones quirúrgicas de cambio de sexo. El mismo derecho a la vida, disponible hoy con la eutanasia. Se trata de temas polémicos y, como tales, la disponibilidad de esos derechos se defiende apelando a un bien mayor o un mal menor. Para los ejemplos anteriores, se suele apelar a la libertad individual de “decidir el sexo propio” o al derecho a “una muerte digna”.  Como fuere, se trata de nuevos derechos disponibles a la discreción del individuo que años atrás eran indisponibles. En este sentido, cabría contemplar la historia reciente del derecho también como la historia de una frontera móvil entre lo indisponible y lo disponible.
 
-Lo cual no quiere decir que esa frontera avance siempre en una sola dirección, ni que todos los ámbitos jurídicos sigan idéntica trayectoria, si bien, en lo relacionado con el cuerpo del individuo, el avance suele ser en la misma dirección. No quiere decir  tampoco que la autonomía llegue a sustituir por completo a la tutela objetiva. Ambas lógicas conviven y, no pocas veces, chocan entre sí. Por eso mismo resulta interesante observar dónde se sitúa esa frontera en cada momento.
+Lo cual no quiere decir que esa frontera avance siempre en una sola dirección, ni que todos los ámbitos jurídicos sigan idéntica trayectoria, si bien, en lo relacionado con el cuerpo del individuo, el avance sí se está dando en la misma dirección. No quiere decir tampoco que la autonomía llegue a sustituir por completo a la tutela objetiva. Ambas lógicas conviven y, no pocas veces, chocan entre sí. Por eso mismo resulta interesante observar dónde se sitúa esa frontera en cada momento.
 
-La expansión de la autonomía trae consigo una pregunta de apariencia sencilla que, sin embargo, encierra no pocas dificultades: ¿quién es, exactamente, el sujeto que decide?
+La expansión de la autonomía trae consigo una pregunta que encierra no pocas dificultades: ¿quién es exactamente el sujeto que decide?
 
 En el lenguaje jurídico hablamos del titular de un derecho. Pero el titular no existe en el vacío: es una persona situada en una familia, en una comunidad, en unas instituciones, en un lenguaje, en una determinada trama económica y cultural.
 
@@ -64,27 +64,25 @@ Hasta la expresión «sobre sí mismo» da por supuesta una separación —no si
 
 El cuerpo es propio - podría argumentarse que ni siquiera, porque somos cuerpo, no tenemos cuerpo -, pero no existe al margen de una sociedad que establece las categorías con que se piensa el cuerpo. La identidad puede vivirse como algo íntimo, y aun así necesita un lenguaje social para poder expresarse. Los deseos parecen pertenecer al individuo, aunque se forjen en un contacto permanente con los demás. Las preferencias personales pueden ser subjetivas y, a la vez, estar condicionadas por instituciones, costumbres, modelos culturales, relaciones de reconocimiento.
 
-Nada de esto invalida la autonomía —realidad fundamental de las sociedades contemporáneas—; lo que obliga a repensar es su alcance como descripción de la condición humana. Que una persona pueda decidir por sí misma no equivale a que se haya constituido a sí misma. Esta distinción cobrará importancia más adelante.
+Nada de esto invalida la autonomía —realidad fundamental de las sociedades contemporáneas—; pero sí obliga a repensar su alcance como descripción de la condición humana. Que una persona pueda decidir por sí misma no equivale a que se haya constituido a sí misma. Esta distinción cobrará importancia como veremos más adelante.
 
 3.  **La soberanía sobre uno mismo**
 
-La autonomía individual puede interpretarse como una forma particular de soberanía: el individuo se erige en autoridad última sobre ciertos aspectos de su propia existencia.
+La autonomía individual puede interpretarse como una forma particular de soberanía: el individuo se erige en autoridad absoluta y exclusiva última sobre ciertos aspectos de su propia existencia.
 
-La comparación con la soberanía política no es un mero adorno retórico.
-
-La soberanía estatal implica una capacidad de decisión que no depende, dentro de ciertos límites, de una autoridad superior. La autonomía individual reproduce, a otra escala, buena parte de esa misma estructura: el sujeto reclama una esfera en la que su voluntad ha de ser la última palabra.
+En relación a la comparación con la soberanía política diremos que la soberanía estatal implica una capacidad de decisión que no depende, dentro de ciertos límites, de una autoridad superior. La autonomía individual reproduce, a otra escala, buena parte de esa misma estructura: el sujeto reclama una esfera en la que su voluntad ha de ser la última palabra.
 
 El fenómeno se vuelve especialmente visible cuando se extiende a terrenos antes sometidos a una regulación más objetiva. El individuo pasa a erigirse en autoridad sobre aspectos de su cuerpo, de su identidad, de sus relaciones, de determinadas decisiones capitales de su existencia. Podría hablarse, así, de una soberanía sobre uno mismo.
 
-Esta soberanía no sustituye a la soberanía estatal —operan en planos distintos—, pero su coexistencia plantea una cuestión de peso para el argumento general de este ensayo.
+Esta soberanía no sustituye a la soberanía estatal —operan en planos distintos—, pero su coexistencia plantea una cuestión de peso para el argumento general de este texto.
 
-Mientras ciertas formas históricas de soberanía política tienden a desagregarse entre instituciones, organizaciones e infraestructuras diversas, la soberanía individual parece, en algunos terrenos, expandirse. Hay en ello algo paradójico: el individuo puede ganar capacidad formal de decisión sobre sí mismo justo cuando pierde capacidad de participar e influir en las condiciones sociales y tecnológicas en las que esa decisión cobra sentido. Este es sin duda uno de los grandes asuntos de nuestro tiempo.
+Mientras ciertas formas históricas de soberanía política tienden a desagregarse entre instituciones, organizaciones e infraestructuras diversas, la soberanía individual parece, en algunos terrenos, expandirse. Dicho de otra forma, el peso de las comunidades o instituciones locales se aligera a la vez que el peso del individuo atómico parece aumentar.Hay en ello algo paradójico: el individuo puede ganar capacidad formal de decisión sobre sí mismo justo cuando pierde capacidad de participar e influir en las condiciones sociales y tecnológicas en las que esa decisión cobra sentido. Este es sin duda uno de los grandes asuntos de nuestro tiempo.
 
 4.  **El consentimiento**
 
 Una de las manifestaciones más claras de esta transformación es la importancia creciente del consentimiento. En un ordenamiento donde predomina la tutela objetiva, el consentimiento del individuo tiene escasa capacidad de alterar la consideración jurídica del acto: puede ser relevante, pero no basta por sí solo.
 
-En un ordenamiento que otorga mayor peso a la autonomía, el consentimiento cumple otra función. Deja de ser una circunstancia más entre otras y puede convertirse en uno de los criterios principales para juzgar la legitimidad de una intervención sobre el individuo.
+En un ordenamiento que otorga mayor peso a la autonomía, el consentimiento pasa de ser una circunstancia más entre otras para convertirse en uno de los criterios principales para juzgar la legitimidad de una intervención sobre el individuo.
 
 Surge así un razonamiento cada vez más familiar: si el individuo es competente, conoce las consecuencias y consiente libremente, ¿qué motivo hay para impedirle decidir?
 
@@ -110,9 +108,9 @@ La existencia misma de ámbitos indisponibles revela que una sociedad se define 
 
 Que ciertos bienes sean indisponibles significa que la comunidad afirma, de manera explícita o tácita, que su valor no depende enteramente de la preferencia del individuo que los posee o a quien afectan.
 
-El derecho, además, no se limita a resolver conflictos entre individuos presentes; contribuye también a conservar ciertas condiciones de la vida colectiva para quienes todavía no forman parte de ella. Toda sociedad necesita reproducirse mediante instituciones estables, saberes, lenguajes, reglas, infraestructuras, ciertas formas de confianza. Nada de esto brota espontáneamente en cada generación.
+El derecho, además, no se limita a resolver conflictos entre individuos presentes; contribuye también a conservar ciertas condiciones de la vida colectiva para quienes todavía no forman parte de ella. Toda sociedad necesita reproducirse mediante instituciones estables, saberes, lenguajes, reglas, infraestructuras, ciertas formas de confianza.
 
-De ahí que la protección jurídica pueda tener un alcance que trasciende al individuo actual. La pregunta sobre lo disponible abarca, así, una pregunta sobre la continuidad. La autonomía del presente entra, de este modo, en relación con la existencia futura de la comunidad. Lo que venimos en llamar privatización del derecho marida bien con movimientos globalistas apátridas y soberanías sin patria.
+De ahí que la protección jurídica pueda tener un alcance que trasciende al individuo actual. La pregunta sobre lo disponible abarca, así, una pregunta sobre la continuidad. La autonomía del presente entra, de este modo, en relación con la existencia futura de la comunidad. Por ello, lo que hemos venido en llamar privatización del derecho marida bien con movimientos globalistas apátridas y soberanías sin patria.
 
 Existe, además, una razón de orden sociológico que ayuda a explicar por qué la expansión de la autonomía individual ha cobrado tanto relieve en las sociedades occidentales contemporáneas. La tutela objetiva de ciertos bienes presupone, cuando menos, un acuerdo sobre aquello que merece protegerse con independencia de las preferencias particulares. En sociedades relativamente homogéneas, ese acuerdo puede descansar sobre una tradición histórica, cultural o religiosa compartida. No hace falta que todos los ciudadanos coincidan en todo; basta con que exista un fondo común lo bastante amplio para que ciertas respuestas resulten evidentes por sí mismas.
 
@@ -126,13 +124,13 @@ Cuanto menor es el acuerdo sobre lo que la sociedad debe querer, mayor puede ser
 
 6.  **El individuo autofundado**
 
-Bajo esta apariencia de haber encontrado una solución aséptica o neutral, según describíamos antes,  se esconde una contradicción que queda como problema latente. El principio de autonomía necesita figurarse un individuo capaz de decidir por sí mismo. Pero ese individuo que decide no se ha hecho a sí mismo.
+Bajo esta apariencia de haber encontrado una solución aséptica o neutral, según describíamos antes, se esconde una contradicción que queda como problema latente. El principio de autonomía necesita figurarse un individuo capaz de decidir por sí mismo. Pero ese individuo que decide no se ha hecho a sí mismo.
 
 Antes de poder elegir, ha recibido una lengua, y antes de formular sus preferencias, ha aprendido ciertas categorías. La autonomía que el individuo reclama es posterior a su educación en instituciones que no eligió. Sus deseos se forjan en el trato con otros. Más aún, sus criterios de valor proceden de una tradición. Hasta su propia idea de lo que significa ser autónomo es una construcción histórica.
 
 Hay, pues, una diferencia entre ser jurídicamente autónomo en algunas decisiones y ser antropológicamente autosuficiente. Lo primero es un sujeto de derechos. Lo segundo sería un individuo capaz de constituirse a sí mismo al margen de las relaciones que lo preceden. Mientras que lo primero existe, cabe dudar de lo segundo.
 
-Esta distinción deja ver una paradoja de la modernidad jurídica: cuanto más se afianza la capacidad del individuo para decidir sobre sí mismo, más decisivo resulta el entramado previo que hace posible esa misma capacidad. La autonomía necesita condiciones: educación, seguridad, lenguaje, orden jurídico, etc.  La libertad no se engendra a sí misma.
+Esta distinción deja ver una paradoja de la modernidad jurídica: cuanto más se afianza la capacidad del individuo para decidir sobre sí mismo, más decisivo resulta el entramado previo que hace posible esa misma capacidad. La autonomía necesita condiciones: educación, seguridad, lenguaje, orden jurídico, etc. y la libertad no se engendra a sí misma.
 
 De aquí nace una paradoja que puede pasar inadvertida cuando solo se repara en la expansión de los derechos individuales. Más autonomía formal no equivale, necesariamente, a más autosuficiencia. Una persona puede contar con mayores facultades jurídicas sobre su propia vida y depender, al mismo tiempo, de un número creciente de estructuras que escapan a su control. Quizás esa persona elija entre incontables opciones de consumo y, con todo, dependa de redes económicas que ignora. O pueda definir aspectos importantes de su identidad, y necesitar instituciones, tecnologías y lenguajes para dar cuerpo a esa definición. También pueda quizás expresar con entera libertad una preferencia, y descubrir que su capacidad real de intervenir depende de algoritmos que ordenan la atención de los demás.
 
@@ -148,7 +146,7 @@ Tampoco es estática la frontera entre lo disponible y lo indisponible.
 
 El ejemplo de la compraventa de órganos ilustra un límite que hoy parece evidente para la mayoría. Y esa misma evidencia autoriza una pregunta histórica: ¿por qué ciertas cosas nos resultan hoy evidentes, y otras no?
 
-Una posibilidad puede permanecer fuera del campo de lo discutible durante décadas. Luego asoma en una conversación marginal. Más tarde se convierte en materia de debate académico, político o mediático. Y puede, finalmente, incorporarse a las alternativas que contempla el legislador. Las fronteras de lo jurídicamente imaginable son también, ellas mismas, históricas.
+Una posibilidad puede permanecer fuera del campo de lo discutible durante décadas. Más tarde se convierte en materia de debate académico, político o mediático. Y puede, finalmente, incorporarse a las alternativas que contempla el legislador. Las fronteras de lo jurídicamente imaginable son también, ellas mismas, históricas.
 
 Por eso no debemos conformarnos con saber qué bienes son hoy indisponibles, sino en examinar qué criterios empleamos para decidir que deban seguir siéndolo y qué tipo de sociedad prevalece con esas leyes.
 
@@ -158,7 +156,7 @@ Ernst-Wolfgang Böckenförde formuló esta dificultad en una observación ya cé
 
 La expansión de la autonomía individual puede muy bien contarse entre las grandes conquistas de la libertad moderna. Pero esa expansión no resuelve la cuestión de las condiciones que hacen posible la libertad misma.
 
-Un orden jurídico puede reconocer la autonomía; no puede decretar el sentido de responsabilidad necesario para ejercerla. La protección de la libertad difícilmente puede garantizar por sí sola que una sociedad cuente con un ethos compartido capaz de sostener sus instituciones. En las decisiones sobre el ensanchamiento de la capacidad individual de decidir rara vez hay una previsión de qué efectos tendrá sobre la comunidad la suma de millones de decisiones particulares.
+Un orden jurídico puede reconocer la autonomía, pero difícilmente puede decretar el sentido de responsabilidad necesario para ejercerla. La protección de la libertad no garantiza por sí sola que una sociedad cuente con un ethos compartido capaz de sostener sus instituciones. En las decisiones sobre el ensanchamiento de la capacidad individual de decidir rara vez hay una previsión de qué efectos tendrá sobre la comunidad la suma de millones de decisiones particulares.
 
 Ahí reside la paradoja. La autonomía necesita un mundo que no ha elegido. Y cuanto más se presenta a sí misma como fundamento suficiente del orden jurídico, más arduo resulta explicar de dónde procede ese mundo previo.
 
@@ -186,12 +184,12 @@ Llegados a este punto, cabe describir la transformación con mayor precisión. N
 
 No todos los ámbitos recorren esta trayectoria, ni todos los bienes llegan al mismo punto; pero la dirección se deja ver con la claridad suficiente como para hacer de ella objeto de análisis. El sujeto que decide sobre sí mismo parece convertirse también en el sujeto llamado a determinar sus propios deseos, a construir su identidad, a fijar por sí mismo lo que considera valioso.
 
-En este punto el derecho tropieza con un límite antropológico, porque el sujeto jurídico puede ser autónomo sin ser autofundado. Sus decisiones se producen sobre un terreno que no ha escogido. Esta última observación enlaza el presente capítulo con el dedicado al deseo y las relaciones digitales. Allí el problema se presentaba bajo otra forma. El individuo parecía desear con entera autonomía, pero su deseo estaba mediado por los otros: la mirada ajena contribuía a formar la imagen que tenía de sí mismo. Aquí topamos con una estructura semejante, pero en otro plano. El individuo se presenta como sujeto autónomo del derecho, capaz de decidir sobre lo que le concierne. Y sin embargo, las condiciones que hacen posible esa decisión proceden de un entramado institucional, cultural y lingüístico que lo precede.
+En este punto el derecho tropieza con un límite antropológico, porque el sujeto jurídico puede ser autónomo sin ser autofundado. Sus decisiones se producen sobre un terreno que no ha escogido. Esta última observación enlaza el presente texto con otro de esta web dedicado al deseo y las relaciones digitales. Allí el problema se presentaba bajo otra forma. El individuo parecía desear con entera autonomía, pero su deseo estaba mediado por los otros: la mirada ajena contribuía a formar la imagen que tenía de sí mismo. Aquí topamos con una estructura semejante, pero en otro plano. El individuo se presenta como sujeto autónomo del derecho, capaz de decidir sobre lo que le concierne. Y sin embargo, las condiciones que hacen posible esa decisión proceden de un entramado institucional, cultural y lingüístico que lo precede.
 
 En ambos casos asoma una misma figura: el individuo que se piensa a sí mismo como fuente de sí mismo y que, sin embargo, solo puede constituirse dentro de relaciones que no gobierna y que cada vez le son más remotas y ajenas.  La tecnología añadirá todavía una capa más a este problema.
 
-Las redes sociales pueden convertir al otro en instancia permanente de reconocimiento. Las plataformas pueden separar la audiencia de la comunidad, y la mirada, de la presencia. La inteligencia artificial puede llevar la mediación más lejos aún, hasta intervenir en las mismas operaciones lingüísticas con que los individuos expresan sus deseos, sus decisiones, sus identidades.
+Las redes sociales pueden convertir al otro en instancia permanente de reconocimiento sobre plataformas que separan la audiencia de la comunidad, y la mirada, de la presencia. La inteligencia artificial puede llevar la mediación más lejos aún, hasta intervenir en las mismas operaciones lingüísticas con que los individuos expresan sus deseos, sus decisiones, sus identidades.
 
 Por eso es necesario siempre preguntarse quién interviene en las condiciones por las que ese sujeto llega a decidir qué quiere, quién es, qué considera posible. Ahí encuentra la autonomía individual su límite más interesante: no tanto en una autoridad exterior que le prohíba decidir cuanto en las condiciones que preceden a la decisión misma.
 
-Y es precisamente en ese punto donde la transformación jurídica descrita en este capítulo empieza a encontrarse con la transformación antropológica y tecnológica que recorre el resto de este libro.
+Y es precisamente en ese punto donde la transformación jurídica descrita en este texto empieza a encontrarse con la transformación antropológica y tecnológica que recorre el resto de esta web.
