@@ -1,5 +1,5 @@
 ---
-title: "Del bien jurídico protegido a la autonomía individual"
+title: "Privatización del derecho"
 date: "2010-05-06T20:09:30"
 slug: "el-mito-de-tener-derecho"
 categories: ["filosofia-y-letras"]
@@ -10,7 +10,7 @@ section: "Filosofía y letras"
 
 En las sociedades occidentales contemporáneas, y de manera muy singular en la española, se advierte un fenómeno que, con las debidas cautelas, llamaré privatización del derecho.
 
-La expresión puede inducir a confusión inicial. No aludo a la privatización en su sentido institucional, esto es al traslado de una competencia desde el Estado hacia empresas o particulares. Las materias que aquí se tratna siguen sometidas al derecho público y continúan siendo objeto de regulación estatal. La mutación reside en el modo en que el ordenamiento decide qué merece protección en cuanto bien público, fuera del alcance de la decisión individual,  y qué pasa a regularse como un bien disponible a la decisión del sujeto, quien queda legitimado para pronunciarse sobre aquello que se protege.
+La expresión puede inducir a confusión inicial. No aludo a la privatización en su sentido institucional, esto es al traslado de una competencia desde el Estado hacia empresas o particulares. Las materias que aquí se tratan siguen sometidas al derecho público y continúan siendo objeto de regulación estatal. La mutación reside en el modo en que el ordenamiento decide qué merece protección en cuanto bien público, fuera del alcance de la decisión individual, y qué pasa a regularse como un bien disponible a la decisión del sujeto, quien queda legitimado para pronunciarse sobre aquello que se protege. Esta es la acepción del sintagma "privatización del derecho" aquí empleado.
 
 Ciertos bienes e intereses que la tradición jurídica concebía como objeto de una tutela objetiva - en cuanto bienes de interés público - empiezan a configurarse, poco a poco, como ámbitos de decisión de los ciudadanos, en su condición de titulares privados. No es, pues, la existencia de la intervención pública lo que se ve afectado, sino su fundamento último. Donde antes prevalecía la protección de un bien juzgado valioso para la sociedad política, gana terreno la autonomía de quien aparece como su dueño o titular.
 
@@ -38,13 +38,13 @@ Esta distinción arroja luz sobre el cambio contemporáneo.
 
 Buena parte de la evolución jurídica reciente, especialmente en España en los último treinta años,  parece encaminarse a ensanchar aquello que puede quedar bajo la decisión del titular. La autonomía de la voluntad gana terreno y, con ella, la capacidad del individuo para determinar el uso, el destino o el significado jurídico de ciertos bienes vinculados a su propia persona.
 
-No desaparece la regulación pública; cambia, eso sí, el lugar desde el que se justifica.
+Como señalábamos antes, no es que desaparezca la regulación pública; cambia, eso sí, el lugar desde el que se determina la decisión.
 
 El derecho sigue fijando condiciones, procedimientos y límites, pero otorga un peso creciente a una pregunta que antes resultaba casi secundaria: ¿qué quiere el (nuevo) titular?
 
-Este desplazamiento se deja ver, con distintos matices e intensidades, en debates tan contemporáneos como la eutanasia, la gestación subrogada, el alcance del consentimiento en ciertas intervenciones sobre la integridad corporal (“cambio de sexo”) o, con rasgos propios, la regulación del aborto.
+Este desplazamiento se deja ver, con distintos matices e intensidades, en debates contemporáneos como la eutanasia, la gestación subrogada, el alcance del consentimiento en ciertas intervenciones sobre la integridad corporal (“cambio de sexo”) o, con rasgos propios, la regulación del aborto.
 
-No hace falta zanjar aquí ninguno de esos debates para advertir el elemento que los recorre a todos. En cada uno aparece, bajo formas distintas, la misma cuestión sobre dónde pasa la frontera entre lo protegido y lo disponible.
+No hace falta zanjar aquí ninguno de esos debates para advertir el elemento que los recorre a todos. En cada uno aparece, bajo formas distintas, la misma cuestión sobre dónde pasa la frontera entre lo comunitariamente protegido y lo individualmente disponible.
 
 ¿Debe el ordenamiento preservar objetivamente cierto bien aunque su titular desee disponer de él? ¿O debe admitir que, bajo determinadas condiciones, es precisamente la decisión del titular la que da al ordenamiento razón para permitir tal conducta?
 
