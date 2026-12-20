@@ -11,7 +11,7 @@ summary: "Selección de cinco autores que han reflexionado sobre la tensión ent
 
 La relación entre los antepasados y el olvido es un asunto antropológico de primer orden. Recordar a quienes nos precedieron es necesario para comprendernos en el tiempo y en el mundo. Más aún, nuestro forma de estar en el mundo hoy está influenciada por nuestros antepasados. Sin embargo, el olvido va moldeando lo que de ellos permanece en nosotros.
 
-Dejo aquí una selección de cinco autores magistrales de diversas tradiciones que han reflexionado sobre esta tensión entre memoria y pérdida, entre herencia y desarraigo, ofreciendo perspectivas que iluminan el modo en que los vivos se relacionan con su pasado. Recomiendo la lectura de los libros señalados.
+Dejo aquí una selección de cinco autores de diversas tradiciones que han reflexionado sobre esta tensión entre memoria y pérdida, entre herencia y desarraigo, ofreciendo perspectivas que iluminan el modo en que los vivos se relacionan con su pasado. Recomiendo la lectura de los libros señalados.
 
 #### 1.- Jorge Luis Borges
 
