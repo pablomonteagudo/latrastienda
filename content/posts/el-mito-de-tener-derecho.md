@@ -1,6 +1,6 @@
 ---
 title: "Privatización del derecho"
-date: "2010-05-06T20:09:30"
+date: "2027-01-01T20:09:30"
 slug: "el-mito-de-tener-derecho"
 categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
