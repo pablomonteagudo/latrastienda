@@ -6,7 +6,7 @@ categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
 ---
 
-1.  **La conciencia del otro**
+
 
 Se ha vuelto un lugar común afirmar que las redes sociales son el gran escenario del narcisismo contemporáneo, y a renglón seguido suele añadirse que el narcisismo mismo constituye uno de los males de nuestro tiempo. Son explicaciones directas y ya casi consensuadas, que en este texto vamos a rebatir, o al menos a explicar desde un punto de vista distinto. La novedad del fenómeno de nuestros días creo que reside en otro lugar, pues no estamos ante una fascinación desmedida por uno mismo de origen. Nuestra hipótesis es que lo novedoso del presente es la dificultad creciente para sostener un deseo propio sin que otros lo vean antes deseable. Así, la actividad inicial que parecía guiada por un narcisismo ya forjado, realmente consiste en construir ideas sobre uno mismo en conciencias ajenas para, acto seguido, observar si esas ideas son objeto de admiración y deseo y, en última instancia caso de conseguirlo, repetir el proceso en otras conciencias, ahora ya sí movido en muchos casos por narcisismo o deseo de atención. 
 
