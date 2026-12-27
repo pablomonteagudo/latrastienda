@@ -1,6 +1,6 @@
 ---
 title: "Las tecnologías de la globalización"
-date: "2025-05-04T06:49:40"
+date: "2026-01-01T06:49:40"
 slug: "articulo-basilisco"
 categories: ["filosofia-y-letras"]
 tags: ["letras"]
@@ -12,11 +12,7 @@ summary: "Tomando como punto de partida la hipótesis de una tercera fase de las
 
 1.  **Introducción**
 
-Una función puede considerarse inseparable de un lugar por razones muy distintas. Puede estar físicamente ligada a él, puede depender de una infraestructura instalada allí o puede requerir que quien la ejecuta se encuentre presente en el mismo espacio. Durante buena parte de la historia de las tecnologías modernas, estas tres condiciones tendieron a coincidir. Control, ejecución e infraestructura formaban un conjunto colocalizado.
-
-Las tecnologías que interesan a este capítulo introducen, cada una a su manera y escala, una ruptura de esa coincidencia. Permiten que quien decide una operación no sea quien la ejecuta, que la ejecución no tenga que producirse donde se encuentra el usuario y que la infraestructura que la sostiene pueda encontrarse fuera del territorio en el que sus efectos se producen.
-
-No se trata de que la materia desaparezca ni de que las operaciones se vuelvan incorpóreas. Lo que ocurre es que el objeto afectado sobre el que recae una operación, el control de la operación y gran parte de la infraestructura crítica que sostiene la operación se encuentran desplazados. Ésta es la condición técnica de la desagregación.
+Las tecnologías de la globalización son el conjunto de infraestructuras digitales, sistemas de telecomunicaciones y redes de transporte que interconectan economías, sociedades y culturas en tiempo real alrededor del planeta. Impulsadas por la lógica de las economías de escala —donde los altos costos de desarrollo e infraestructura exigen una expansión continua a nuevos mercados para alcanzar la rentabilidad y sobrevivir frente a la competencia—, estas herramientas no se limitan al intercambio de información o al comercio internacional. De hecho, suele pasarse por alto una de sus capacidades más determinantes y que de manera especial nos interesa analizar aquí: el control remoto a escala mundial. Esta característica perfora las fronteras tradicionales de los Estados para intervenir de manera directa y local en operaciones físicas y digitales situadas a miles de kilómetros de distancia, sin necesidad de presencia humana ni apenas infraestructura en el terreno. Gracias a tecnologías como el Internet de las Cosas (IoT), la computación en la nube y las redes de baja latencia, hoy es posible dirigir cadenas de producción automatizadas, administrar infraestructuras energéticas o coordinar equipos laborales dentro de otro territorio nacional desde una única pantalla, consolidando así una capacidad de acción remota y sincronizada que responde a la necesidad de operar a gran escala más allá de los límites geopolíticos.
 
 Por razones de extensión, nos centraremos en cuatro desarrollos tecnológicos concretos que, sin ser exclusivos sino junto con otros, tienen la relevancia suficiente para entender el asunto que nos ocupa: 1.- la separación de las tecnologías SDN/NFV entre el plano de ejecución y los planos de control y gestión; 2.- el cloud computing; 3.- las nuevas constelaciones de satélites de órbita baja; y 4.- la inteligencia artificial.
 
