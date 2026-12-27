@@ -1,6 +1,6 @@
 ---
 title: "Reformulación geométrica de la ontología de Gustavo Bueno"
-date: "1995-07-28T19:27:49"
+date: "2026-01-01T19:27:49"
 slug: "una-interpretacion-geometrica-de-la-ontologia-materialista-de-gustavo-bueno-mediante-procesos-fractales"
 categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
