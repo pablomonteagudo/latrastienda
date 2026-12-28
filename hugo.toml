@@ -43,7 +43,7 @@ summaryLength = 40
     weight = 3
   [[menu.main]]
     name = 'International'
-    pageRef = '/international'
+    pageRef = '/categories/international'
     weight = 30
 
 [markup.goldmark.renderer]
