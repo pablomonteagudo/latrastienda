@@ -41,6 +41,10 @@ summaryLength = 40
     name = 'Antifilosofía y antitecnología'
     pageRef = '/antifilosofia-y-antitecnologia'
     weight = 3
+  [[menu.main]]
+    name = 'International'
+    pageRef = '/international'
+    weight = 30
 
 [markup.goldmark.renderer]
   unsafe = true
