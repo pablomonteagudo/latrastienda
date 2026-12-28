@@ -44,7 +44,7 @@ summaryLength = 40
   [[menu.main]]
     name = 'International'
     pageRef = '/categories/international'
-    weight = 30
+    weight = 4
 
 [markup.goldmark.renderer]
   unsafe = true
