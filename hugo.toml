@@ -1,4 +1,4 @@
-baseURL = 'https://www.monbrox.com'
+baseURL = 'https://monbrox.com'
 locale = 'es-es'
 languageCode = 'es'
 defaultContentLanguage = 'es'
