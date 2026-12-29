@@ -9,7 +9,7 @@ canonifyURLs = true
 summaryLength = 40
 
 [permalinks]
-  posts = '/:year/:month/:day/:slug/'
+  posts = '/:slug/'
   categories = '/category/:slug/'
 
 [taxonomies]
