@@ -47,7 +47,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Generar la web
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        run: hugo --gc --minify --baseURL "https://monbrox.com"
 
       - uses: actions/upload-pages-artifact@v3
         with:
