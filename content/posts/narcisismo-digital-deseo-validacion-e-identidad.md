@@ -1,6 +1,6 @@
 ---
 title: "Narcisismo digital"
-date: "2026-01-02T19:00:31"
+date: "2025-01-02T19:00:31"
 slug: "narcisismo-digital-deseo-validacion-e-identidad"
 categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
