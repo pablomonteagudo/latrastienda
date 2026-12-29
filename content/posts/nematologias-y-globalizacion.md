@@ -1,6 +1,6 @@
 ---
 title: "Nematologías de la globalización."
-date: "2026-01-01T09:49:49"
+date: "2026-02-01T09:49:49"
 slug: "nematologias-y-globalizacion"
 categories: ["filosofia-y-letras"]
 section: "Filosofía y letras"
