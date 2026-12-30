@@ -42,8 +42,8 @@ summaryLength = 40
     pageRef = '/antifilosofia-y-antitecnologia'
     weight = 3
   [[menu.main]]
-    name = 'International'
-    pageRef = '/categories/international'
+    name = 'Translated'
+    pageRef = '/categories/translated'
     weight = 4
 
 [markup.goldmark.renderer]
