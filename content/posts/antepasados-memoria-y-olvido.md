@@ -9,9 +9,9 @@ summary: "Selección de cinco autores que han reflexionado sobre la tensión ent
 ---
 
 
-La relación entre los antepasados y el olvido es un asunto antropológico de primer orden. Recordar a quienes nos precedieron es necesario para comprendernos en el tiempo y en el mundo. Más aún, nuestro forma de estar en el mundo hoy está influenciada por nuestros antepasados. Sin embargo, el olvido va moldeando lo que de ellos permanece en nosotros.
+El abismo que se abre entre la memoria de nuestros antepasados y el avance del olvido constituye una de las heridas más hondas y desoladoras. Aferrarse a la memoria de quienes nos precedieron es un acto de resistencia frente al vértigo de ignorar quiénes somos y de dónde venimos. Cada uno de nuestros pasos lleva consigo la huella invisible de quienes nos antecedieron; pero el olvido avanza, inexorable, como una marea que lo arrastra todo: devora los rostros, desdibuja los nombres y va borrando, poco a poco, los últimos vestigios de quienes aún habitan en nosotros.
 
-Dejo aquí una selección de cinco autores de diversas tradiciones que han reflexionado sobre esta tensión entre memoria y pérdida, entre herencia y desarraigo, ofreciendo perspectivas que iluminan el modo en que los vivos se relacionan con su pasado. Recomiendo la lectura de los libros señalados.
+Reúno aquí las voces de cinco autores, pertenecientes a tradiciones diversas, que se han atrevido a contemplar de frente esa desgarradora fractura entre la memoria y la pérdida, entre el arraigo y el desamparo, entre la presencia de los que fueron y su paulatina desaparición. Sus páginas nos enfrentan a la fragilidad de los vivos ante la tarea imposible de rescatar a sus muertos de las sombras del olvido. Que estas líneas sirvan, pues, de invitación a adentrarse en sus libros, donde la literatura se convierte en una forma de resistencia contra la desaparición y en el último refugio de quienes el tiempo amenaza con borrar para siempre.
 
 #### 1.- Jorge Luis Borges
 
