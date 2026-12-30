@@ -3,7 +3,7 @@
 title: "Numenization of Artificial Intelligence"
 date: "2025-01-01T22:00:00+01:00"
 slug: "numenization-artificial-intelligence"
-categories: ["translated"]
+categories: ["Translated"]
 section: "Translated"
 ---
 
